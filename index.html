@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMI Service</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f6f8;margin:0;padding:16px}
+.box{max-width:700px;margin:auto;background:#fff;padding:20px;border-radius:12px}
+input,textarea,select,button{width:100%;padding:12px;margin:6px 0;box-sizing:border-box;font-size:16px}
+button{background:#16a34a;color:#fff;border:0;border-radius:8px;font-weight:bold}
+.item{border:1px solid #ddd;border-radius:8px;padding:12px;margin:10px 0}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>SMI Service</h2>
+<input id="nama" placeholder="Nama pelanggan">
+<input id="hp" placeholder="No HP / WA">
+<input id="barang" placeholder="Barang, misal HP Samsung A12">
+<textarea id="keluhan" placeholder="Keluhan"></textarea>
+<select id="status">
+<option>Baru Masuk</option>
+<option>Dikerjakan</option>
+<option>Selesai</option>
+<option>Sudah Diambil</option>
+</select>
+<button onclick="simpan()">Simpan Servisan</button>
+<div id="daftar"></div>
+</div>
+<script>
+let data=JSON.parse(localStorage.getItem('smi')||'[]');
+function tampil(){
+daftar.innerHTML=data.map((x,i)=>`<div class="item"><b>${x.nama}</b> - ${x.status}<br>${x.barang}<br>${x.keluhan}<br>${x.hp}<br><button onclick="hapus(${i})">Hapus</button></div>`).join('');
+}
+function simpan(){
+data.unshift({nama:nama.value,hp:hp.value,barang:barang.value,keluhan:keluhan.value,status:status.value});
+localStorage.setItem('smi',JSON.stringify(data));tampil();
+nama.value=hp.value=barang.value=keluhan.value='';
+}
+function hapus(i){data.splice(i,1);localStorage.setItem('smi',JSON.stringify(data));tampil();}
+tampil();
+</script>
+</body>
+</html>
