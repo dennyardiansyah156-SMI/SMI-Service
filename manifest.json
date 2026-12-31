@@ -1,15 +1,21 @@
-
+{
   "name": "SMI Service",
   "short_name": "SMI Service",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#16a34a",
+  "theme_color": "#dc2626",
   "icons": [
     {
-      "src": "https://github.com/dennyardiansyah156-SMI.png?size=512",
+      "src": "Image_20261231161209_705_14.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "Image_20261231161209_705_14.jpg",
       "sizes": "512x512",
-      "type": "image/png",
+      "type": "image/jpeg",
       "purpose": "any"
     }
   ]
