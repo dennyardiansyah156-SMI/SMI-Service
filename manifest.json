@@ -1,0 +1,16 @@
+
+  "name": "SMI Service",
+  "short_name": "SMI Service",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a",
+  "icons": [
+    {
+      "src": "https://github.com/dennyardiansyah156-SMI.png?size=512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
