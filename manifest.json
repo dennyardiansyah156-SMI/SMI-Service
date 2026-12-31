@@ -1,21 +1,23 @@
 {
-  "name": "SMI Service",
-  "short_name": "SMI Service",
+  "name": "SMI SERVICE",
+  "short_name": "SMI",
+  "description": "Aplikasi Servis Motor Injeksi",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#dc2626",
+  "background_color": "#000000",
+  "theme_color": "#0a1f44",
+  "orientation": "portrait",
   "icons": [
     {
-      "src": "Image_20261231161209_705_14.jpg",
+      "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/jpeg",
+      "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "Image_20261231161209_705_14.jpg",
+      "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/jpeg",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
